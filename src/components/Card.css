@@ -1,0 +1,18 @@
+#card{
+    height: 300px;
+    width: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-family: Arial, Helvetica, sans-serif;
+    background: azure;
+}
+#image{
+    width: 200%;
+    height: 200px;
+    object-fit: cover;
+    
+}
+#content{
+    padding: 15px;
+}
